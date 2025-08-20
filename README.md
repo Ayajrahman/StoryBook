@@ -1,7 +1,18 @@
 # React + TypeScript + Vite + StoryBook
 
+## 📌 Features
+- ⚡️ Vite for fast builds and HMR  
+- 🎨 Tailwind CSS for utility-first styling  
+- 📚 Storybook for isolated component development  
+- 🧩 Reusable components (DataTable, Input, Buttons, etc.)  
+- 🔒 Password input with toggle visibility  
+- 📱 Fully responsive design  
+
+
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+
+
 
 Currently, two official plugins are available:
 
